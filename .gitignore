@@ -1,0 +1,17 @@
+.venv/
+.cache/
+.build/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+.env*
+dist/
+build/
+*.log
+*.pth
+*.safetensors
+*.zip
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

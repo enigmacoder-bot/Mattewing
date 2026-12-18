@@ -1,0 +1,22 @@
+Mattewing 0.1.0 | Windows x64 CPU edition
+
+Extract the entire ZIP into a short writable folder such as C:\Apps.
+Keep Mattewing.exe, the runtime, models and assets folders together.
+Open Mattewing.exe. Drop an image and press Ctrl+Enter, then Ctrl+S.
+
+Processing is local. No Python setup, GPU, account or model download is needed.
+For less memory use, select 512. First use takes longer while BEN3 loads.
+FFmpeg and ffprobe on PATH are optional for WebM and audio transfer.
+Without them the app exports silent MP4.
+
+If startup fails, run this in a command prompt inside the extracted folder
+to see the underlying error.
+
+runtime\python.exe -E -s -B launch.pyw
+
+For an MSVCP140 or VCRUNTIME140 error install Microsoft's x64 Visual C++
+Redistributable from https://aka.ms/vs/17/release/vc_redist.x64.exe
+For missing Media Foundation on Windows N, install the Media Feature Pack.
+
+Support and source https://github.com/enigmacoder-bot/Mattewing
+See CREDITS.md and DEPENDENCIES.txt for the model and runtime notices.
